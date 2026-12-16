@@ -1,0 +1,58 @@
+{
+	"ID": "bb6fbecf458db0ecffa5e2a5155b2b4f",
+	"TypeName": "FlaxEditor.Content.Settings.LayersAndTagsSettings",
+	"EngineBuild": 7015,
+	"Data": {
+	"Tags": [
+		"Bullet",
+		"Player",
+		"PlayerColorMesh",
+		"SaveGame",
+		"SaveGameScene"
+	],
+	"Layers": [
+		"Default",
+		"Player",
+		"Trigger",
+		"Interaction",
+		"SmallProps",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		""
+	],
+	"TerrainLayers": [
+		null,
+		null,
+		null,
+		null,
+		null,
+		null,
+		null,
+		null
+	]
+}
+}

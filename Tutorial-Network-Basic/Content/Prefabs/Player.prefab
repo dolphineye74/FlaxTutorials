@@ -1,0 +1,99 @@
+{
+	"ID": "6637d7994d46008a931a2b9af793c1c1",
+	"TypeName": "FlaxEngine.Prefab",
+	"EngineBuild": 7018,
+	"Data": [
+	{
+		"ID": "116693fd4e25698fd6fb028027c361d9",
+		"TypeName": "Game.PlayerActor",
+		"V": {
+	"PlayerCamera": "66e834b84ae27851971f548e883b20ff"
+},
+		"Name": "Player",
+		"StaticFlags": 0,
+		"Layer": 1
+	},
+	{
+		"ID": "7e4c341e41cd7ac0199aae9052bdb0f7",
+		"TypeName": "Game.PlayerMovementScript",
+		"ParentID": "116693fd4e25698fd6fb028027c361d9",
+		"V": {}
+	},
+	{
+		"ID": "4db95be943f89a6dfa129b93918ace7b",
+		"TypeName": "Game.PlayerTransformReplicationScript",
+		"ParentID": "116693fd4e25698fd6fb028027c361d9",
+		"V": {}
+	},
+	{
+		"ID": "66e834b84ae27851971f548e883b20ff",
+		"TypeName": "FlaxEngine.Camera",
+		"ParentID": "116693fd4e25698fd6fb028027c361d9",
+		"Name": "Camera",
+		"Layer": 1
+	},
+	{
+		"ID": "330b688a49a3e4587b4244aded0d2225",
+		"TypeName": "FlaxEngine.StaticModel",
+		"ParentID": "66e834b84ae27851971f548e883b20ff",
+		"Name": "CameraModel",
+		"Transform": {
+			"Orientation": {
+				"X": 0.0,
+				"Y": -0.7071068286895752,
+				"Z": 0.0,
+				"W": 0.7071068286895752
+			},
+			"Scale": {
+				"X": 2.0,
+				"Y": 2.0,
+				"Z": 2.0
+			}
+		},
+		"Layer": 1,
+		"Model": "6b2835214005c674b0156b90c65a3985",
+		"Buffer": {
+			"Entries": [
+				{
+					"Material": "00000000000000000000000000000000",
+					"ShadowsMode": 3,
+					"Visible": true,
+					"ReceiveDecals": true
+				}
+			]
+		}
+	},
+	{
+		"ID": "37a72e6a41a0fd5866ed0eb32c83f35e",
+		"TypeName": "FlaxEngine.StaticModel",
+		"ParentID": "116693fd4e25698fd6fb028027c361d9",
+		"Name": "SphereMesh",
+		"Transform": {
+			"Orientation": {
+				"X": 0.0,
+				"Y": -0.7071068286895752,
+				"Z": 0.0,
+				"W": 0.7071068286895752
+			},
+			"Scale": {
+				"X": 0.5,
+				"Y": 0.5,
+				"Z": 0.5
+			}
+		},
+		"Layer": 1,
+		"Model": "dd86c4724bf734c4959d23b3c74faa05",
+		"DrawModes": 7,
+		"Buffer": {
+			"Entries": [
+				{
+					"Material": "8391b6da40053a988a0959ab9f26f700",
+					"ShadowsMode": 3,
+					"Visible": true,
+					"ReceiveDecals": false
+				}
+			]
+		}
+	}
+]
+}
