@@ -1,0 +1,15 @@
+{
+	"ID": "7529f69e4d941ca1b04fdea47c176604",
+	"TypeName": "FlaxEngine.Prefab",
+	"EngineBuild": 7018,
+	"Data": [
+	{
+		"ID": "7184b49f4cdba7454a7f05ba80737637",
+		"TypeName": "Game.PlayerControllerActor",
+		"V": {
+	"PlayerPrefab": "6637d7994d46008a931a2b9af793c1c1"
+},
+		"Name": "PlayerControllerActor"
+	}
+]
+}
